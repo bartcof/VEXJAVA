@@ -16,3 +16,8 @@ RU: VEXJAVA — лёгкая Java IDE с редактором кода, упра
 
 ### Центр проектов
 ![Центр проектов](screenshots/04-project-center.jpg)
+## 🚀 Download
+
+### VEXLORA 3.0
+
+[⬇️ Download VEXLORA 3.0](https://github.com/bartcof/VEXJAVA/releases/latest)
